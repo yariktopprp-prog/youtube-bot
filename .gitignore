@@ -1,0 +1,5 @@
+.env
+youtube_sessions/
+downloads/
+__pycache__/
+profiles_config.json
